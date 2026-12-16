@@ -6,24 +6,22 @@
 
 We build Metrolist, a free, open-source YouTube Music client.
 
-<a href="https://metrolist.cc"><img src="https://raw.githubusercontent.com/MetrolistGroup/.github/main/profile/assets/website.svg" width="16" height="16" alt="" /> Website</a> ·
-<a href="https://dsc.gg/metrolist"><img src="https://raw.githubusercontent.com/MetrolistGroup/.github/main/profile/assets/discord.svg" width="16" height="16" alt="" /> Discord</a> ·
-<a href="https://t.me/metrolistapp"><img src="https://raw.githubusercontent.com/MetrolistGroup/.github/main/profile/assets/telegram.svg" width="16" height="16" alt="" /> Telegram</a>
+<a href="https://metrolist.cc"><img src="https://img.shields.io/badge/Website-metrolist.cc-ED5564?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website: metrolist.cc" height="28" /></a>
+<a href="https://dsc.gg/metrolist"><img src="https://img.shields.io/badge/Discord-Join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join us on Discord" height="28" /></a>
+<a href="https://t.me/metrolistapp"><img src="https://img.shields.io/badge/Telegram-Follow-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Follow on Telegram" height="28" /></a>
 
 </div>
 
 ## What we're working on
 
-Most development is focused on [Metrolist](https://metrolist.cc), a Kotlin Multiplatform YouTube Music client.
-
-You can get it now [on our website](https://metrolist.cc).
+Most of our work goes into [Metrolist](https://github.com/MetrolistGroup/Metrolist), a Kotlin Multiplatform YouTube Music client. Download it from [metrolist.cc](https://metrolist.cc).
 
 ## Projects
 
 | Repository | Description | Stack |
 |---|---|---|
-| [Metrolist](https://github.com/MetrolistGroup/Metrolist) | Current Multiplatform client | Kotlin |
-| [metroserver](https://github.com/MetrolistGroup/metroserver) | Backend for Listen Together, our shared playback feature | Go |
+| [Metrolist](https://github.com/MetrolistGroup/Metrolist) | Kotlin Multiplatform YouTube Music client | Kotlin |
+| [metroserver](https://github.com/MetrolistGroup/metroserver) | Backend for Listen Together, our shared playback feature | Rust |
 | [innertubex](https://github.com/MetrolistGroup/innertubex) | InnerTube API client used by Metrolist | Kotlin |
 | [quackjs](https://github.com/MetrolistGroup/quackjs) | YouTube player signature handling in Kotlin, using Faraday hints | Kotlin |
 | [metrobot](https://github.com/MetrolistGroup/metrobot) | Discord and Telegram bot for the Metrolist community | Go |
@@ -40,11 +38,10 @@ You can get it now [on our website](https://metrolist.cc).
 
 ## Sponsors
 
-<a href="https://www.blacksmith.sh">
-  <img src="https://raw.githubusercontent.com/MetrolistGroup/.github/main/profile/assets/blacksmith-powered.svg" alt="CI powered by Blacksmith" height="28" />
-</a>
+<a href="https://www.blacksmith.sh"><img src="https://raw.githubusercontent.com/MetrolistGroup/.github/main/profile/assets/blacksmith-powered.svg" alt="CI powered by Blacksmith" height="28" /></a>
+<a href="https://sentry.io"><img src="https://img.shields.io/badge/Errors%20monitored%20by-Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" alt="Error monitoring by Sentry" height="28" /></a>
 
-[Blacksmith](https://www.blacksmith.sh) sponsors all of our CI usage. [Sentry](https://sentry.io) provides a free subscription for error monitoring.
+[Blacksmith](https://www.blacksmith.sh) covers all of our CI. [Sentry](https://sentry.io) gives us a free plan for error monitoring.
 
 ## Disclaimer
 
