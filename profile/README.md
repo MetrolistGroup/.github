@@ -21,6 +21,7 @@ Most of our work goes into [Metrolist](https://github.com/MetrolistGroup/Metroli
 | Repository | Description | Stack |
 |---|---|---|
 | [Metrolist](https://github.com/MetrolistGroup/Metrolist) | Kotlin Multiplatform YouTube Music client | Kotlin |
+| [Downbeat](https://github.com/MetrolistGroup/Downbeat) | Beat and vocal detection models and training scripts for Metrolist Mix | Python, PyTorch |
 | [metroserver](https://github.com/MetrolistGroup/metroserver) | Backend for Listen Together, our shared playback feature | Rust |
 | [innertubex](https://github.com/MetrolistGroup/innertubex) | InnerTube API client used by Metrolist | Kotlin |
 | [quackjs](https://github.com/MetrolistGroup/quackjs) | YouTube player signature handling in Kotlin, using Faraday hints | Kotlin |
@@ -28,7 +29,7 @@ Most of our work goes into [Metrolist](https://github.com/MetrolistGroup/Metroli
 | [metrosite](https://github.com/MetrolistGroup/metrosite) | Source for [metrolist.cc](https://metrolist.cc) | Vue |
 | [faraday](https://github.com/MetrolistGroup/faraday) | Remote configuration registry for YouTube player settings | TypeScript |
 | [metroproto](https://github.com/MetrolistGroup/metroproto) | Shared protocol definitions for Listen Together | Protobuf |
-| [MetrolistManager](https://github.com/MetrolistGroup/MetrolistManager) | Build manager for Metrolist KMP on Windows | Go |
+| [MetrolistManager](https://github.com/MetrolistGroup/MetrolistManager) | Installs, updates and repairs Metrolist Desktop on Windows | C#, WinUI 3 |
 
 ## Get involved
 
